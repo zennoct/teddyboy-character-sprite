@@ -1,0 +1,79 @@
+# 古惑仔角色图 对照文档（70 张）
+
+- 仓库：https://github.com/zennoct/character-sprite （public）
+- 图床域名：`https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/<percent-encoded 文件名>`
+- 用法：把表里的「图床网址」整行复制走即可；中文/括号已做 percent-encode，直接用。
+- 共 70 张，文件名与源目录一致。
+
+| 原文件名 | 图床网址 |
+| --- | --- |
+| 01_陈浩南_01原青男篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/01_%E9%99%88%E6%B5%A9%E5%8D%97_01%E5%8E%9F%E9%9D%92%E7%94%B7%E7%AF%87.webp |
+| 01_陈浩南_02靓坤篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/01_%E9%99%88%E6%B5%A9%E5%8D%97_02%E9%9D%93%E5%9D%A4%E7%AF%87.webp |
+| 01_陈浩南_03花仔荣篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/01_%E9%99%88%E6%B5%A9%E5%8D%97_03%E8%8A%B1%E4%BB%94%E8%8D%A3%E7%AF%87.webp |
+| 01_陈浩南_04靓坤回归篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/01_%E9%99%88%E6%B5%A9%E5%8D%97_04%E9%9D%93%E5%9D%A4%E5%9B%9E%E5%BD%92%E7%AF%87.webp |
+| 02_细细粒（苏阿细）_01原青男篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/02_%E7%BB%86%E7%BB%86%E7%B2%92%EF%BC%88%E8%8B%8F%E9%98%BF%E7%BB%86%EF%BC%89_01%E5%8E%9F%E9%9D%92%E7%94%B7%E7%AF%87.webp |
+| 02_细细粒（苏阿细）_02靓坤篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/02_%E7%BB%86%E7%BB%86%E7%B2%92%EF%BC%88%E8%8B%8F%E9%98%BF%E7%BB%86%EF%BC%89_02%E9%9D%93%E5%9D%A4%E7%AF%87.webp |
+| 02_细细粒（苏阿细）_03花仔荣篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/02_%E7%BB%86%E7%BB%86%E7%B2%92%EF%BC%88%E8%8B%8F%E9%98%BF%E7%BB%86%EF%BC%89_03%E8%8A%B1%E4%BB%94%E8%8D%A3%E7%AF%87.webp |
+| 02_细细粒（苏阿细）_04靓坤回归篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/02_%E7%BB%86%E7%BB%86%E7%B2%92%EF%BC%88%E8%8B%8F%E9%98%BF%E7%BB%86%EF%BC%89_04%E9%9D%93%E5%9D%A4%E5%9B%9E%E5%BD%92%E7%AF%87.webp |
+| 03_立花正仁_01原青男篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/03_%E7%AB%8B%E8%8A%B1%E6%AD%A3%E4%BB%81_01%E5%8E%9F%E9%9D%92%E7%94%B7%E7%AF%87.webp |
+| 03_立花正仁_02靓坤篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/03_%E7%AB%8B%E8%8A%B1%E6%AD%A3%E4%BB%81_02%E9%9D%93%E5%9D%A4%E7%AF%87.webp |
+| 03_立花正仁_03花仔荣篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/03_%E7%AB%8B%E8%8A%B1%E6%AD%A3%E4%BB%81_03%E8%8A%B1%E4%BB%94%E8%8D%A3%E7%AF%87.webp |
+| 03_立花正仁_04靓坤回归篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/03_%E7%AB%8B%E8%8A%B1%E6%AD%A3%E4%BB%81_04%E9%9D%93%E5%9D%A4%E5%9B%9E%E5%BD%92%E7%AF%87.webp |
+| 04_德川由贵_01原青男篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/04_%E5%BE%B7%E5%B7%9D%E7%94%B1%E8%B4%B5_01%E5%8E%9F%E9%9D%92%E7%94%B7%E7%AF%87.webp |
+| 05_原青男_01原青男篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/05_%E5%8E%9F%E9%9D%92%E7%94%B7_01%E5%8E%9F%E9%9D%92%E7%94%B7%E7%AF%87.webp |
+| 05_原青男_01原青男篇_花炮会.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/05_%E5%8E%9F%E9%9D%92%E7%94%B7_01%E5%8E%9F%E9%9D%92%E7%94%B7%E7%AF%87_%E8%8A%B1%E7%82%AE%E4%BC%9A.webp |
+| 06_大飞_03花仔荣篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/06_%E5%A4%A7%E9%A3%9E_03%E8%8A%B1%E4%BB%94%E8%8D%A3%E7%AF%87.webp |
+| 06_大飞_04靓坤回归篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/06_%E5%A4%A7%E9%A3%9E_04%E9%9D%93%E5%9D%A4%E5%9B%9E%E5%BD%92%E7%AF%87.webp |
+| 07_肥尸_04靓坤回归篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/07_%E8%82%A5%E5%B0%B8_04%E9%9D%93%E5%9D%A4%E5%9B%9E%E5%BD%92%E7%AF%87.webp |
+| 08_山鸡（赵山河）_02靓坤篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/08_%E5%B1%B1%E9%B8%A1%EF%BC%88%E8%B5%B5%E5%B1%B1%E6%B2%B3%EF%BC%89_02%E9%9D%93%E5%9D%A4%E7%AF%87.webp |
+| 08_山鸡（赵山河）_04靓坤回归篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/08_%E5%B1%B1%E9%B8%A1%EF%BC%88%E8%B5%B5%E5%B1%B1%E6%B2%B3%EF%BC%89_04%E9%9D%93%E5%9D%A4%E5%9B%9E%E5%BD%92%E7%AF%87.webp |
+| 09_大天二（梁二）_02靓坤篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/09_%E5%A4%A7%E5%A4%A9%E4%BA%8C%EF%BC%88%E6%A2%81%E4%BA%8C%EF%BC%89_02%E9%9D%93%E5%9D%A4%E7%AF%87.webp |
+| 09_大天二（梁二）_03花仔荣篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/09_%E5%A4%A7%E5%A4%A9%E4%BA%8C%EF%BC%88%E6%A2%81%E4%BA%8C%EF%BC%89_03%E8%8A%B1%E4%BB%94%E8%8D%A3%E7%AF%87.webp |
+| 09_大天二（梁二）_04靓坤回归篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/09_%E5%A4%A7%E5%A4%A9%E4%BA%8C%EF%BC%88%E6%A2%81%E4%BA%8C%EF%BC%89_04%E9%9D%93%E5%9D%A4%E5%9B%9E%E5%BD%92%E7%AF%87.webp |
+| 10_包皮_01原青男篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/10_%E5%8C%85%E7%9A%AE_01%E5%8E%9F%E9%9D%92%E7%94%B7%E7%AF%87.webp |
+| 10_包皮_02靓坤篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/10_%E5%8C%85%E7%9A%AE_02%E9%9D%93%E5%9D%A4%E7%AF%87.webp |
+| 10_包皮_03花仔荣篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/10_%E5%8C%85%E7%9A%AE_03%E8%8A%B1%E4%BB%94%E8%8D%A3%E7%AF%87.webp |
+| 10_包皮_04-赤柱服刑.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/10_%E5%8C%85%E7%9A%AE_04-%E8%B5%A4%E6%9F%B1%E6%9C%8D%E5%88%91.webp |
+| 10_包皮_04靓坤回归篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/10_%E5%8C%85%E7%9A%AE_04%E9%9D%93%E5%9D%A4%E5%9B%9E%E5%BD%92%E7%AF%87.webp |
+| 11_大佬B（细B）_01原青男篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/11_%E5%A4%A7%E4%BD%ACB%EF%BC%88%E7%BB%86B%EF%BC%89_01%E5%8E%9F%E9%9D%92%E7%94%B7%E7%AF%87.webp |
+| 11_大佬B（细B）_02靓坤篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/11_%E5%A4%A7%E4%BD%ACB%EF%BC%88%E7%BB%86B%EF%BC%89_02%E9%9D%93%E5%9D%A4%E7%AF%87.webp |
+| 11_大佬B（细B）_03花仔荣篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/11_%E5%A4%A7%E4%BD%ACB%EF%BC%88%E7%BB%86B%EF%BC%89_03%E8%8A%B1%E4%BB%94%E8%8D%A3%E7%AF%87.webp |
+| 12_蒋天生_01原青男篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/12_%E8%92%8B%E5%A4%A9%E7%94%9F_01%E5%8E%9F%E9%9D%92%E7%94%B7%E7%AF%87.webp |
+| 12_蒋天生_02靓坤篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/12_%E8%92%8B%E5%A4%A9%E7%94%9F_02%E9%9D%93%E5%9D%A4%E7%AF%87.webp |
+| 12_蒋天生_03花仔荣篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/12_%E8%92%8B%E5%A4%A9%E7%94%9F_03%E8%8A%B1%E4%BB%94%E8%8D%A3%E7%AF%87.webp |
+| 12_蒋天生_04靓坤回归篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/12_%E8%92%8B%E5%A4%A9%E7%94%9F_04%E9%9D%93%E5%9D%A4%E5%9B%9E%E5%BD%92%E7%AF%87.webp |
+| 13_陈耀_02靓坤篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/13_%E9%99%88%E8%80%80_02%E9%9D%93%E5%9D%A4%E7%AF%87.webp |
+| 13_陈耀_03花仔荣篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/13_%E9%99%88%E8%80%80_03%E8%8A%B1%E4%BB%94%E8%8D%A3%E7%AF%87.webp |
+| 13_陈耀_04靓坤回归篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/13_%E9%99%88%E8%80%80_04%E9%9D%93%E5%9D%A4%E5%9B%9E%E5%BD%92%E7%AF%87.webp |
+| 14_靓坤_02靓坤篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/14_%E9%9D%93%E5%9D%A4_02%E9%9D%93%E5%9D%A4%E7%AF%87.webp |
+| 14_靓坤_03花仔荣篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/14_%E9%9D%93%E5%9D%A4_03%E8%8A%B1%E4%BB%94%E8%8D%A3%E7%AF%87.webp |
+| 14_靓坤_04-澳门炸车毁容白绷带.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/14_%E9%9D%93%E5%9D%A4_04-%E6%BE%B3%E9%97%A8%E7%82%B8%E8%BD%A6%E6%AF%81%E5%AE%B9%E7%99%BD%E7%BB%B7%E5%B8%A6.webp |
+| 14_靓坤_04靓坤回归篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/14_%E9%9D%93%E5%9D%A4_04%E9%9D%93%E5%9D%A4%E5%9B%9E%E5%BD%92%E7%AF%87.webp |
+| 15_花仔荣（阿Ray）_02靓坤篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/15_%E8%8A%B1%E4%BB%94%E8%8D%A3%EF%BC%88%E9%98%BFRay%EF%BC%89_02%E9%9D%93%E5%9D%A4%E7%AF%87.webp |
+| 15_花仔荣（阿Ray）_03-独眼罩疯魔态.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/15_%E8%8A%B1%E4%BB%94%E8%8D%A3%EF%BC%88%E9%98%BFRay%EF%BC%89_03-%E7%8B%AC%E7%9C%BC%E7%BD%A9%E7%96%AF%E9%AD%94%E6%80%81.webp |
+| 15_花仔荣（阿Ray）_03花仔荣篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/15_%E8%8A%B1%E4%BB%94%E8%8D%A3%EF%BC%88%E9%98%BFRay%EF%BC%89_03%E8%8A%B1%E4%BB%94%E8%8D%A3%E7%AF%87.webp |
+| 16_天收_02靓坤篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/16_%E5%A4%A9%E6%94%B6_02%E9%9D%93%E5%9D%A4%E7%AF%87.webp |
+| 16_天收_03花仔荣篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/16_%E5%A4%A9%E6%94%B6_03%E8%8A%B1%E4%BB%94%E8%8D%A3%E7%AF%87.webp |
+| 16_天收_04-开颅光头长疤战神.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/16_%E5%A4%A9%E6%94%B6_04-%E5%BC%80%E9%A2%85%E5%85%89%E5%A4%B4%E9%95%BF%E7%96%A4%E6%88%98%E7%A5%9E.webp |
+| 16_天收_04靓坤回归篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/16_%E5%A4%A9%E6%94%B6_04%E9%9D%93%E5%9D%A4%E5%9B%9E%E5%BD%92%E7%AF%87.webp |
+| 17_狂人_03花仔荣篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/17_%E7%8B%82%E4%BA%BA_03%E8%8A%B1%E4%BB%94%E8%8D%A3%E7%AF%87.webp |
+| 17_狂人_04-天台碎面罩真容.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/17_%E7%8B%82%E4%BA%BA_04-%E5%A4%A9%E5%8F%B0%E7%A2%8E%E9%9D%A2%E7%BD%A9%E7%9C%9F%E5%AE%B9.webp |
+| 17_狂人_04靓坤回归篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/17_%E7%8B%82%E4%BA%BA_04%E9%9D%93%E5%9D%A4%E5%9B%9E%E5%BD%92%E7%AF%87.webp |
+| 18_牛雄_03花仔荣篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/18_%E7%89%9B%E9%9B%84_03%E8%8A%B1%E4%BB%94%E8%8D%A3%E7%AF%87.webp |
+| 18_牛雄_04靓坤回归篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/18_%E7%89%9B%E9%9B%84_04%E9%9D%93%E5%9D%A4%E5%9B%9E%E5%BD%92%E7%AF%87.webp |
+| 19_文龙_01原青男篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/19_%E6%96%87%E9%BE%99_01%E5%8E%9F%E9%9D%92%E7%94%B7%E7%AF%87.webp |
+| 20_阿郎_04靓坤回归篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/20_%E9%98%BF%E9%83%8E_04%E9%9D%93%E5%9D%A4%E5%9B%9E%E5%BD%92%E7%AF%87.webp |
+| 21_韩宾_04靓坤回归篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/21_%E9%9F%A9%E5%AE%BE_04%E9%9D%93%E5%9D%A4%E5%9B%9E%E5%BD%92%E7%AF%87.webp |
+| 22_十三妹_04靓坤回归篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/22_%E5%8D%81%E4%B8%89%E5%A6%B9_04%E9%9D%93%E5%9D%A4%E5%9B%9E%E5%BD%92%E7%AF%87.webp |
+| 23_恐龙_04靓坤回归篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/23_%E6%81%90%E9%BE%99_04%E9%9D%93%E5%9D%A4%E5%9B%9E%E5%BD%92%E7%AF%87.webp |
+| 24_林日清（屯门色魔）_04靓坤回归篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/24_%E6%9E%97%E6%97%A5%E6%B8%85%EF%BC%88%E5%B1%AF%E9%97%A8%E8%89%B2%E9%AD%94%EF%BC%89_04%E9%9D%93%E5%9D%A4%E5%9B%9E%E5%BD%92%E7%AF%87.webp |
+| 25_丁瑶_02靓坤篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/25_%E4%B8%81%E7%91%B6_02%E9%9D%93%E5%9D%A4%E7%AF%87.webp |
+| 25_丁瑶_04靓坤回归篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/25_%E4%B8%81%E7%91%B6_04%E9%9D%93%E5%9D%A4%E5%9B%9E%E5%BD%92%E7%AF%87.webp |
+| 26_KK_03花仔荣篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/26_KK_03%E8%8A%B1%E4%BB%94%E8%8D%A3%E7%AF%87.webp |
+| 26_KK_04-大天二大婚新娘.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/26_KK_04-%E5%A4%A7%E5%A4%A9%E4%BA%8C%E5%A4%A7%E5%A9%9A%E6%96%B0%E5%A8%98.webp |
+| 26_KK_04靓坤回归篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/26_KK_04%E9%9D%93%E5%9D%A4%E5%9B%9E%E5%BD%92%E7%AF%87.webp |
+| 27_方婷_02靓坤篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/27_%E6%96%B9%E5%A9%B7_02%E9%9D%93%E5%9D%A4%E7%AF%87.webp |
+| 28_攀脚龙媚媚_01原青男篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/28_%E6%94%80%E8%84%9A%E9%BE%99%E5%AA%9A%E5%AA%9A_01%E5%8E%9F%E9%9D%92%E7%94%B7%E7%AF%87.webp |
+| 29_游采妮_04靓坤回归篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/29_%E6%B8%B8%E9%87%87%E5%A6%AE_04%E9%9D%93%E5%9D%A4%E5%9B%9E%E5%BD%92%E7%AF%87.webp |
+| 30_麦当娜_03花仔荣篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/30_%E9%BA%A6%E5%BD%93%E5%A8%9C_03%E8%8A%B1%E4%BB%94%E8%8D%A3%E7%AF%87.webp |
+| 30_麦当娜_04靓坤回归篇.webp | https://gcore.jsdelivr.net/gh/zennoct/character-sprite@main/30_%E9%BA%A6%E5%BD%93%E5%A8%9C_04%E9%9D%93%E5%9D%A4%E5%9B%9E%E5%BD%92%E7%AF%87.webp |
